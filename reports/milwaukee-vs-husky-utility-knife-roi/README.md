@@ -8,11 +8,11 @@
 
 A restoration tech recorded a short side-by-side demo of a one-hand **Milwaukee Fastback** and a two-hand **Husky** folding utility knife. Opening and closing the Milwaukee took about **1.5–2 seconds** with one hand. The Husky took about **3.5–4 seconds** and needed both hands, with a grip change on the way open and on the way closed.
 
-Using a blended **~4 seconds per cycle** difference (about 2 seconds of raw handling plus about 2 seconds for the "off-hand tax" described below), and assuming 250 workdays a year and a $35/hr loaded technician wage:
+Using a blended **~4 seconds per cycle** difference (about 2 seconds of raw handling plus about 2 seconds for the "off-hand tax" described below), and assuming 250 workdays a year and a **$25–$30/hr direct base technician wage**:
 
-- At a realistic mixed average of **15 open/close cycles a day**, the one-hand knife saves about **4.2 hours a year**, or about **$146 a year** in loaded labor per tech.
-- The Milwaukee costs about **$8–$10 more** per knife than the Husky. At 15 cycles a day, a tech would have to lose **about 15–16 Milwaukees a year (more than one a month)** before the cheaper Husky comes out ahead.
-- At a typical loss rate of **2–6 knives a year**, the extra knife cost is only **$18–$54 a year**, so the Milwaukee returns roughly **3x–8x** on loaded labor alone.
+- At a realistic mixed average of **15 open/close cycles a day**, the one-hand knife saves about **4.2 hours a year**, or about **$104–$125 a year** in direct labor per tech.
+- The Milwaukee costs about **$8–$10 more** per knife than the Husky. At 15 cycles a day, a tech would have to lose **about 12–14 Milwaukees a year (about one a month)** before the cheaper Husky comes out ahead.
+- At a typical loss rate of **2–6 knives a year**, the extra knife cost is only **$18–$54 a year**, so the Milwaukee returns roughly **2x–7x** on direct labor alone.
 
 ---
 
@@ -63,19 +63,21 @@ The tech who ran the demo pointed out that 40 cycles a day felt high. On an insu
 
 Assumptions:
 - 250 workdays per year
-- $35/hr loaded technician wage (wage plus burden)
+- $25–$30/hr direct base technician wage (not fully loaded; see note below the table)
 - $65/hr billable equivalent, shown for reference only
 - ~4 s per cycle blended difference (raw handling + off-hand tax)
 - ~$9 midpoint price difference per knife (see Section 4)
 
-| Usage | Cycles/day | Cycles/yr | Time saved/yr | Loaded labor saved/yr ($35/hr) | Billable equivalent ($65/hr) | Break-even lost knives/yr |
+| Usage | Cycles/day | Cycles/yr | Time saved/yr | Direct labor saved/yr ($25–$30/hr) | Billable equivalent ($65/hr billable rate) | Break-even lost knives/yr (at $9 delta) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Light days | 5 | 1,250 | 1.4 hrs | **~$49** | ~$90 | ~5–6 |
-| **Realistic mixed average** | **15** | **3,750** | **4.2 hrs** | **~$146** | **~$270** | **~15–16** |
-| Heavy insulation / containment | 30 | 7,500 | 8.3 hrs | **~$292** | ~$540 | ~30+ |
-| High-volume containment / demo | 40 | 10,000 | 11.1 hrs | **~$390** | ~$720 | ~40+ |
+| Light days | 5 | 1,250 | 1.39 hrs | **~$35–$42** | ~$90 | ~4–5 |
+| **Realistic mixed average** | **15** | **3,750** | **4.17 hrs** | **~$104–$125** | **~$270** | **~12–14** |
+| Heavy insulation / containment | 30 | 7,500 | 8.33 hrs | **~$208–$250** | ~$540 | ~23–28 |
+| High-volume containment / demo | 40 | 10,000 | 11.11 hrs | **~$278–$333** | ~$720 | ~31–37 |
 
-If you count only the raw ~2 s mechanical difference and leave out the off-hand tax, the loaded-labor savings are about half: ~$24, ~$73, ~$146, and ~$194 a year across the same four rows.
+Wage note: **$25–$30/hr is the direct base wage.** The fully loaded employer cost, including payroll taxes, workers' comp, and benefits, would push these labor savings about **25–30% higher**.
+
+If you count only the raw ~2 s mechanical difference and leave out the off-hand tax, the direct-labor savings are about half: ~$17–$21, ~$52–$63, ~$104–$125, and ~$139–$167 a year across the same four rows.
 
 ---
 
@@ -87,9 +89,9 @@ If you count only the raw ~2 s mechanical difference and leave out the off-hand 
 | Husky two-hand folding utility knife | ~$6–$7 |
 | **Price difference** | **~$8–$10 (using $9 midpoint)** |
 
-- **At the realistic 15 cycles/day average**, the one-hand knife saves about $146 a year in loaded labor. That covers about **16 extra Milwaukee purchases**. So a tech would have to lose **more than one knife every month (~15–16 a year)** before the cheaper Husky saves the company money.
-- **At typical loss rates (2–6 knives a year)**, the extra cost of buying Milwaukees is about **$18–$54 a year** per tech, against about **$146 a year** in saved labor. That is roughly a **3x–8x return** on loaded labor alone, before counting billable value.
-- **Light-use exception:** a tech who opens and closes the knife only about 5 times a day saves about $49 a year. For that tech, losing 6 or more knives a year would tip the math toward the Husky.
+- **At the realistic 15 cycles/day average**, the one-hand knife saves about $104–$125 a year in direct labor. That covers about **12–14 extra Milwaukee purchases**. So a tech would have to lose **about one knife every month (~12–14 a year)** before the cheaper Husky saves the company money.
+- **At typical loss rates (2–6 knives a year)**, the extra cost of buying Milwaukees is about **$18–$54 a year** per tech, against about **$104–$125 a year** in saved direct labor. That is roughly a **2x–7x return** on direct labor alone, before counting billable value.
+- **Light-use exception:** a tech who opens and closes the knife only about 5 times a day saves about $35–$42 a year. For that tech, losing about 4–5 or more knives a year would tip the math toward the Husky.
 
 ---
 
@@ -97,7 +99,7 @@ If you count only the raw ~2 s mechanical difference and leave out the off-hand 
 
 ### Crawlspace and jobsite search time
 
-At $35/hr loaded (about $0.58 a minute), a tech who spends **25 minutes** looking for a dropped $15 knife, or **12 minutes** looking for a $7 knife, has already cost the company more in labor than a replacement knife costs. In tight crawlspaces, the sensible call is usually to replace the knife rather than hunt for it.
+At a $25–$30/hr direct wage (about $0.42–$0.50 a minute), searching for a dropped **$15 Milwaukee** costs as much as a replacement after **30–36 minutes** of tech time, and a dropped **$7 Husky** after **14–17 minutes**. In tight crawlspaces, the sensible call is usually to replace the knife rather than hunt for it.
 
 Color matters here too. A **bright red Milwaukee** stands out against dark crawlspace dirt and insulation much more than a **matte black Husky**. That should cut both the time spent searching and the number of knives that are never found.
 
@@ -111,8 +113,8 @@ When closing a knife takes two hands, a tech whose other hand is full tends to l
 
 For restoration and trade operations managers:
 
-- **Buy the one-hand Milwaukee Fastback for working techs.** At a realistic ~15 open/close cycles a day, it saves about 4 hours and ~$146 a year per tech in loaded labor, and the extra purchase cost is small.
-- **Don't let knife price drive the decision.** The Husky only comes out ahead if a tech loses more than about one knife a month at average usage. A loss rate that high is a crew accountability issue, not a reason to buy cheaper knives.
+- **Buy the one-hand Milwaukee Fastback for working techs.** At a realistic ~15 open/close cycles a day, it saves about 4 hours and ~$104–$125 a year per tech in direct labor (more if fully loaded), and the extra purchase cost is small.
+- **Don't let knife price drive the decision.** The Husky only comes out ahead if a tech loses about one knife a month (12–14 a year) or more at average usage. A loss rate that high is a crew accountability issue, not a reason to buy cheaper knives.
 - **Don't spend crew time hunting for dropped knives** in crawlspaces or debris. Replacing a $7–$15 knife is cheaper than the labor to find it, and the red Milwaukee is easier to spot.
 - **Count the safety benefit.** One-hand closing means fewer open blades left lying around on site.
 
@@ -123,4 +125,4 @@ For restoration and trade operations managers:
 - Timings come from one field tech's 12.4-second demo clip and are approximate (±0.5 s).
 - Cycles per day vary a lot by task. The 5–40 range reflects the tech's own estimate.
 - The off-hand tax (~2 s per cycle) is an estimate, not a timed measurement. The raw mechanical difference alone (~2 s) still favors the one-hand knife.
-- Wage, billable rate, and knife prices are planning figures. Swap in your own loaded labor rate and current street prices to rerun the math.
+- Wage, billable rate, and knife prices are planning figures. Swap in your own wage (direct or fully loaded) and current street prices to rerun the math.
