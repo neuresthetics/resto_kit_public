@@ -14,5 +14,5 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 The Apache License above covers the standard RestoKit kit, now named
-RestoKit Mitigation (restokit_mitigation_<x.y.z>.json, also served as
-resto_kit_<x.y.z>.json). See LEGAL.md.
+RestoKit Mitigation (restokit_mitigation_<x.y.z>.json, plus the earlier
+resto_kit_<x.y.z>.json files). See LEGAL.md.

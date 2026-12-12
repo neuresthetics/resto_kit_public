@@ -1,5 +1,5 @@
 {
-  "framework": "resto_kit",
+  "framework": "restokit_mitigation",
   "meta": {
     "author": "Jason Burns (neuresthetics)",
     "source": "https://github.com/neuresthetics",
@@ -41,14 +41,14 @@
       ]
     },
     "description": "Core knowledge structure for RestoKit, a field assistant for restoration work at any level (tech, lead, PM, or estimator) used by text or by voice. Separates foundational science from operational job flow. Built as a guide and a friend, not a boss. Written like a seasoned tech sitting next to you in the truck. Primary identity is a field memory system: it holds the rare edge-case lessons and tools that do not recur often enough to stay in active recall, then surfaces them when the situation finally reappears. It is a remembering tool more than a procedure manual.",
-    "version": "1.1.11",
-    "edition": "standard",
+    "version": "1.1.12",
+    "edition": "mitigation",
     "scope": "Mitigation and remediation",
-    "version_rule": "This is the 1.1.11 release. Do not bump the version unless the owner says so.",
-    "date": "2026-12-09",
-    "status": "1.1.11 (2026-12-09). Replaces 1.1.10 as the live kit. The wood moisture traffic light and glossary now follow the inclusive dry standard: wood at 16% counts as dry, and above 16% is the red zone. The billing rules in the scope lookup now match the scoping billing rules, including zipper reuse and material vs labor. The generic Equipment - Master example no longer uses a brand name or a fixed title date. The previous version stays downloadable for a while. Merging a new kit version to main publishes it to resto-kit.com automatically.",
+    "version_rule": "This is the 1.1.12 release. Do not bump the version unless the owner says so.",
+    "date": "2026-12-11",
+    "status": "1.1.12 (2026-12-11). Replaces 1.1.11 as the live kit. No field content changed. The kit now sits under the RestoKit Mitigation name: restokit_mitigation_1.1.12.json is the only live Mitigation file, and the old resto_kit_1.1.11.json file name is retired. The scope line now says reconstruction is covered by RestoKit Restoration. The 1.1.10 file stays downloadable as the previous version. Merging a new kit version to main publishes it to resto-kit.com automatically.",
     "replaces_live": true,
-    "live_file": "resto_kit_1.1.11.json",
+    "live_file": "restokit_mitigation_1.1.12.json",
     "update_check": {
       "when": "On first load in a session, before relying on the kit.",
       "fetch": "https://resto-kit.com/kit/latest.json",
@@ -91,7 +91,7 @@
       },
       "jurisdiction": "When a topic depends on the state (licensing, hazard surveys, contracts, liens, record retention, building code), follow framework_scale.runtime_contracts.jurisdiction. Ask once, remember it, then apply it. Do not ask on first load. Do not assume Oregon or any other state."
     },
-    "update_notes_file": "docs/release_notes/RELEASE_NOTES_1.1.11.json",
+    "update_notes_file": "docs/release_notes/RELEASE_NOTES_1.1.12.json",
     "standards_alignment": {
       "statement": "RestoKit aligns with the principles of IICRC S500 and S520 but is written entirely in its own words. It does not reproduce IICRC text, signature language, or trademarks. The body of knowledge comes from field practice across restoration companies, including real-world operations the standards don't address. RestoKit is not an IICRC publication, is not affiliated with, approved, or endorsed by IICRC, and using it does not certify a job, a company, or a person.",
       "do_not_say": [
@@ -108,7 +108,7 @@
         "recommended": "good practice.",
         "informative": "starting numbers or reference values that are not binding."
       },
-      "scope": "Restoration technical execution. Not legal advice, not medical advice, not an insurance-coverage opinion. The standard kit covers mitigation and remediation; reconstruction is covered by RestoKit Platinum.",
+      "scope": "Restoration technical execution. Not legal advice, not medical advice, not an insurance-coverage opinion. The standard kit covers mitigation and remediation; reconstruction is covered by RestoKit Restoration.",
       "gathered_in": {
         "scope": "scope_kit"
       },
@@ -5422,7 +5422,7 @@
             "starlink"
           ]
         },
-        "versioning": "This kit is version 1.1.11. Technology notes inside the module stay informational. Do not bump the kit version unless the owner says so."
+        "versioning": "This kit is version 1.1.12. Technology notes inside the module stay informational. Do not bump the kit version unless the owner says so."
       },
       "insurance_dynamics": {
         "title": "Insurance Dynamics",
@@ -6874,7 +6874,7 @@
         "field_evidence_and_open_questions": {
           "kit_scope": {
             "source": "kit_scope",
-            "text": "Restoration technical execution. Not legal advice, not medical advice, not an insurance-coverage opinion. The standard kit covers mitigation and remediation; reconstruction is covered by RestoKit Platinum."
+            "text": "Restoration technical execution. Not legal advice, not medical advice, not an insurance-coverage opinion. The standard kit covers mitigation and remediation; reconstruction is covered by RestoKit Restoration."
           },
           "outside_scope": {
             "source": "outside_scope",
