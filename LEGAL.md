@@ -4,7 +4,7 @@ This page is not legal advice. If this page and [LICENSE](LICENSE) ever conflict
 
 ## License
 
-The standard RestoKit kit in this repository, now named RestoKit Mitigation, is licensed under the [Apache License, Version 2.0](LICENSE). This covers the earlier `resto_kit_<x.y.z>.json` files (1.1.10 and before) and the `restokit_mitigation_<x.y.z>.json` files (live: `restokit_mitigation_1.1.12.json`). See also [NOTICE](NOTICE).
+The standard RestoKit kit in this repository, now named RestoKit Mitigation, is licensed under the [Apache License, Version 2.0](LICENSE). This covers the earlier `resto_kit_<x.y.z>.json` files (1.1.10 and before) and the `restokit_mitigation_<x.y.z>.json` files (live: `restokit_mitigation_1.1.13.json`). See also [NOTICE](NOTICE).
 
 Regular technicians and companies may use the standard kit in their business, and across companies, with no separate license from Neuresthetics LLC. Anyone may fork and customize it, subject to that license.
 
