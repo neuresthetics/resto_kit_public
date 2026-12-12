@@ -112,7 +112,7 @@ Give this instruction to your AI agent:
 Fetch https://resto-kit.com/kit/setup.md and follow it.
 ```
 
-The setup guide loads the kit (version 1.1.11) and tells the agent how to use it. The standard kit files are also in this repository, starting with [`resto_kit_1.1.11.json`](resto_kit_1.1.11.json). Read it at [resto-kit.com](https://resto-kit.com).
+The setup guide loads the kit (version 1.1.11) and tells the agent how to use it. The standard kit, now named RestoKit Mitigation, is also in this repository as [`restokit_mitigation_1.1.11.json`](restokit_mitigation_1.1.11.json). The same kit is also served as [`resto_kit_1.1.11.json`](resto_kit_1.1.11.json), so existing links keep working. Read it at [resto-kit.com](https://resto-kit.com).
 
 Improvements and challenges apply to the kit. If you can improve it, bring it.
 
@@ -132,7 +132,7 @@ The file is organized at the top level as:
   - **`modules`** — field practice, safety, controls, drying, documentation, and related topics
   - **`base_science`** — the why behind the calls
 
-The complete standard kit files are in this repository, including [`resto_kit_1.1.11.json`](resto_kit_1.1.11.json).
+The complete standard kit files are in this repository, including [`restokit_mitigation_1.1.11.json`](restokit_mitigation_1.1.11.json) and the same kit under its earlier name, [`resto_kit_1.1.11.json`](resto_kit_1.1.11.json).
 
 Around the kit, a shop setup looks like this:
 
@@ -185,7 +185,7 @@ Work should still be captured offline and sync when the connection comes back, i
 
 ## Licensing and service
 
-The standard kit is version **1.1.11**. The live file is [`resto_kit_1.1.11.json`](resto_kit_1.1.11.json) in this repository (earlier 1.1.x files are here too). You can also sign in at [resto-kit.com/get-the-kit](https://resto-kit.com/get-the-kit). The [1.1.11 update record](docs/releases/1.1.11.md) describes what changed.
+The standard kit, now named RestoKit Mitigation, is version **1.1.11**. The live file is [`restokit_mitigation_1.1.11.json`](restokit_mitigation_1.1.11.json) in this repository. The same kit is also served under its earlier name, [`resto_kit_1.1.11.json`](resto_kit_1.1.11.json), so existing links keep working (earlier 1.1.x files are here too). You can also sign in at [resto-kit.com/get-the-kit](https://resto-kit.com/get-the-kit). The [1.1.11 update record](docs/releases/1.1.11.md) describes what changed.
 
 This repository is licensed under the [Apache License 2.0](LICENSE). See also [NOTICE](NOTICE). Regular technicians and companies may use the standard kit in their business, and across companies, with no separate license from Neuresthetics LLC. Anyone may fork and customize it. You remain responsible for your own use and for anything you post or submit, and there is no warranty. Plain-language terms are in [LEGAL.md](LEGAL.md). The RestoKit name and logo are trademarks of Neuresthetics LLC and are not licensed; forks must choose another name and must not use the logo. The copyright holder is Neuresthetics LLC. Jason Burns is the author.
 
@@ -202,7 +202,7 @@ Shops that want a company-specific workflow or implementation work can email Jas
 ## Contact
 
 - Site: [resto-kit.com](https://resto-kit.com)
-- The standard kit in this repository: [`resto_kit_1.1.11.json`](resto_kit_1.1.11.json)
+- The standard kit in this repository: [`restokit_mitigation_1.1.11.json`](restokit_mitigation_1.1.11.json) (also served as [`resto_kit_1.1.11.json`](resto_kit_1.1.11.json))
 - Sign-in fetch: [resto-kit.com/get-the-kit](https://resto-kit.com/get-the-kit)
 - Agent setup: [resto-kit.com/kit/setup.md](https://resto-kit.com/kit/setup.md)
 - Email: data@resto-kit.com
